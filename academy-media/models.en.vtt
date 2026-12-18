@@ -1,0 +1,59 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:05.900
+Already have an API key? Let's connect DeepSeek
+to Mira.
+
+00:00:06.200 --> 00:00:12.450 line:18%
+On the welcome screen, choose Use my own API key.
+
+00:00:12.750 --> 00:00:18.700
+Already past the welcome screen? Click the four-
+square Providers icon.
+
+00:00:19.000 --> 00:00:26.700
+Choose the provider that issued your key. Check
+that it is enabled on the right.
+
+00:00:27.000 --> 00:00:33.950
+Paste the key here. Never send it in chat or
+include it in a screenshot.
+
+00:00:34.250 --> 00:00:43.650
+For the official service, keep the default. For a
+compatible service, enter its API base URL.
+
+00:00:43.950 --> 00:00:53.000 line:18%
+Click Test connection. A new custom provider must
+be saved before you test it.
+
+00:00:53.300 --> 00:00:59.100
+Once the test passes, click Save at the top
+right. Why is this extra step important?
+
+00:00:59.400 --> 00:01:08.150 line:18%
+Fetching models uses your saved settings. Click
+Fetch from provider and look at the list on the
+right.
+
+00:01:08.450 --> 00:01:18.500 line:18%
+Find a model you can use and click Add. If
+listing is unavailable, enter the exact model ID
+manually.
+
+00:01:18.800 --> 00:01:26.200 line:18%
+Adding the model is only the first step. Click
+Set as primary beside the model you want.
+
+00:01:26.500 --> 00:01:32.750
+Save once more. Adding a model to your list does
+not necessarily switch the current one.
+
+00:01:33.050 --> 00:01:40.050 line:38%
+In a new Quick Chat ask: What is 17 plus 25?
+Reply with just the number.
+
+00:01:40.350 --> 00:01:50.200
+The answer is 42. Listing a model does not
+guarantee inference access. Always try a real
+message.
